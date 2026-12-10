@@ -1,0 +1,24 @@
+[project]
+name = "tiktok-user-info"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "lain", email = "lain@lain" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "curl-cffi>=0.17.0",
+    "fastsimdjson>=2.0.1",
+    "jmespath>=1.1.0",
+    "loguru>=0.8.0",
+    "lxml>=6.2.1",
+]
+
+[project.scripts]
+tt = "tiktok_user_info:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

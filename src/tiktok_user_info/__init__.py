@@ -1,0 +1,1 @@
+from tiktok_user_info.main import main
